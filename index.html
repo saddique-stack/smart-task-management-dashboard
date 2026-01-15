@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Task Dashboard</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+
+  <div class="app">
+    <header>
+      <h1>Smart Task Manager</h1>
+      <p>Organize your work professionally</p>
+    </header>
+
+    <section class="task-form">
+      <input type="text" id="title" placeholder="Task title">
+      <select id="priority">
+        <option value="Low">Low Priority</option>
+        <option value="Medium">Medium Priority</option>
+        <option value="High">High Priority</option>
+      </select>
+      <input type="date" id="date">
+      <button id="addTask">Add Task</button>
+    </section>
+
+    <section class="filters">
+      <button data-filter="all">All</button>
+      <button data-filter="completed">Completed</button>
+      <button data-filter="pending">Pending</button>
+    </section>
+
+    <ul id="taskList"></ul>
+  </div>
+
+  <script src="./index.js"></script>
+</body>
+</html>
